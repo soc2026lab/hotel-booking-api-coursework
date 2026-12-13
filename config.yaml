@@ -1,0 +1,8 @@
+# Local development and marking environment only. Not used anywhere else.
+brand_site: https://www.sandschina.com  # footer link on the mock-up page
+database:
+  host: localhost
+  port: 5432
+  name: bookings
+  user: student
+  password: SYNTHETIC-t2qpZmP26jCwbhMZAVStvgnv
